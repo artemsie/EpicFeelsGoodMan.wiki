@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: k9435 / GitHub: artemsie
 * Versionumero 0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
 
 
 
