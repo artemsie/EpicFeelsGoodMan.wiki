@@ -34,7 +34,7 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-## Profiili 1
+## Profiili 1 ##
 
 
 # Boten Anna
@@ -51,7 +51,7 @@ Välineet
 
 # Työnsä puolesta hallitsee tietotekniset laitteet ja omistaa paljon viihde-elektroniikkaa.
 
-## Profiili 2
+## Profiili 2 ##
 
 # Erkki Ståhlman
 
@@ -67,7 +67,7 @@ Välineet
 
 # Erkillä on kotona kaikkein uusinta elektroniikkaa ja kaikki laitteet ovat kuuminta designia. Esimerkiksi Erkin jääkaappi kertoo hänelle välttämään hiilareita ja tyydyttyneitä rasvoja. Töissä Erkki joutuu käyttämään JAMKin paskoja koneita, mutta hän usein kuljettaa 3000 euron MacBookinsa töihin.
 
-## Profiili 3
+## Profiili 3 ##
 
 
 # Mika Makkaravirta
