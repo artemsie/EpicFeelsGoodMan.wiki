@@ -4,6 +4,7 @@
 
 [Profiili 3](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Profiili-3)
 
+[Profiili 4](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Profiili-4)
 
 #Profiili 5
 
