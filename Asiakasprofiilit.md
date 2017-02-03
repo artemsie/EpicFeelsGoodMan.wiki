@@ -1,7 +1,7 @@
-# Profiili 1
+#Profiili 1
 
 
-### Boten Anna
+###Boten Anna
 
 Boten Anna on 35-vuotias ohjelmistoinsinööri Protaconilla.
 
@@ -16,9 +16,9 @@ Välineet
 Työnsä puolesta hallitsee tietotekniset laitteet ja omistaa paljon viihde-elektroniikkaa.
 
 
-# Profiili 2
+#Pofiili 2
 
-Erkki Ståhlman
+###Erkki Ståhlman
 
 Erkki on 40-vuotias opettaja JAMKissa.
 
@@ -33,10 +33,10 @@ Välineet
 Erkillä on kotona kaikkein uusinta elektroniikkaa ja kaikki laitteet ovat kuuminta designia. Esimerkiksi Erkin jääkaappi kertoo hänelle välttämään hiilareita ja tyydyttyneitä rasvoja. Töissä Erkki joutuu käyttämään JAMKin paskoja koneita, mutta hän usein kuljettaa 3000 euron MacBookinsa töihin.
 
 
-# Profiili 3
+#Profiili 3
 
 
-Mika Makkaravirta
+###Mika Makkaravirta
 
 Mika on 30-vuotias opettaja JAMKissa.
 
