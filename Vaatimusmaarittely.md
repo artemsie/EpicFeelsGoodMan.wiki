@@ -34,7 +34,7 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiilikuvaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Asiakasprofiilit)
+[Profiilikuvaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Profiilikuvaukset)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
