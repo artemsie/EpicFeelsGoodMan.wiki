@@ -44,7 +44,7 @@ Mika asuu pupuhuhdassa, 30 neliön yksiössä kolmen kissansa kanssa. Mikan vaim
 
 ####Ryhmä
 
-Ohjaaja
+Ohjaaja 2
 
 ####Välineet
 
