@@ -16,7 +16,7 @@ Välineet
 Työnsä puolesta hallitsee tietotekniset laitteet ja omistaa paljon viihde-elektroniikkaa.
 
 
-#Pofiili 2
+#Profiili 2
 
 ###Erkki Ståhlman
 
