@@ -22,6 +22,8 @@ Palveluun luodaan tunnus, jonka nimi on valittavissa täysin vapaasti. Tunnuksen
 
 Käyttötapauskuvaus 2
 
+Ulkoisesti palveluun tunnistautuminen.
+
 Palveluun luodaan tunnus, jonka nimi on valittavissa täysin vapaasti. Opiskelija saa sähköpostiin varmistuslinkin jota painamalla tunnus on käytettävissä. Sähköpostiosoite on vapaasti valittavissa. Opiskelija syöttää koulutusvastaavalta saamansa yksilöllisen arviontikoodin ja liittyy työnsä arviontiprofiiliin. Ensimmäisen kirjautumisen jälkeen opiskelija näkee kaikki arviontiprofiilit joihin hän on liittynyt sekä keskeneräiset arvioinnit.
 
 
