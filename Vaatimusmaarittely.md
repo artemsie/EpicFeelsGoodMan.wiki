@@ -52,9 +52,10 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 
 ![Sidosryhmät](https://i.imgur.com/60CTQWj.png "sidosryhmät kuva")
 
+
 ## Asiakaspolku (Customer Journey)
 
-![Asiakaspolku](http://i.imgur.com/undefined.png "asiakaspolku kuva")
+![Asiakaspolku](http://i.imgur.com/1GsqyZl.png "asiakaspolku kuva")
 
 
 ## Touchpoint
