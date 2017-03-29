@@ -22,14 +22,26 @@
 
 ### Palvelukuvaus
 
+Vaatimusmäärittely käsittää opinnäytetyön arviointiin käytettävän sähköisen työkalun vaatimukset. Työkalua käytetään JAMKin opinnäytetöiden arviontiin.
+
 
 ### Vaatimusmäärittelytyön tilaaja
+
+Työn tilaajana toimi Karo Saharinen Lehtori, Senior Lecturer IT, Institute of Information Technology Teknologia, School of Technology
 
 
 ### Vaatimusmäärittelyn toimittaja
 
+Toimittajana toimi Arttu Siekkinen, Opiskelija, JAMK, kyberturvallisuus
+
 
 ## Asiakastarina
+
+Opiskelijan palautettua opinnäytetyö ja koulutusvastaavan hyväksyttyä tämä sivuston kautta, lähetetään kaikille arviointii osallistuville henkilökohtainen koodi, jolla pääsee arvioimaan työn.
+
+Arvioija syöttää koodin koodikenttään ja pääsee käsiksi opinnäytetyöhön, sekä arviointiin. Arvioinnin voi halutessaan jättää kesken, koska tahansa ja palata uudelleen samaan pisteeseen.
+
+Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen ja valmistuneiden töiden numeroiden keskiarvot ja voi jatkaa tästä eteenpäin opiskelijan kanssa.
 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
@@ -71,25 +83,26 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Työtä ei voi palauttaa tunnistautumatta | 
+| REQ002 | Koulutusvastaavan tulee olla tunnistautunut | 
+| REQ003 | Kielen vaihtaminen mahdollista | 
+| REQ004 | Arviointi pitää pystyä tekemään pelkän puheen ja kuulon avulla | 
+| REQ006 | Arvioijan täytyy saada ilmoitus, kun arviointi on valmis | 
+| REQ007 | Mahdollisen käyttäjätunnuksen salasana täytyy pystyä palauttamaan sähköpostitse |
+| REQ008 | Arvioijan ei ole välttämätöntä kirjautua sisään arvioidakseen työn |
+| REQ009 | Puhetunniste ja ääneen luku |
+| REQ009 | Arviointi pitää pystyä suorittamaan kirjautumatta palveluun |
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
 
-
 ### Suorituskyky? (Performance)
-
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQS001 | Täytyy toimia alle 200ms pingillä | 
+| REQS002 | Täytyy toimi myös vanhemmilla tietokoneilla |
 
 ### Luotettavuus?
 
@@ -97,9 +110,10 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| REQL001 | Opiskelijan ja KV:n täytyy tunnistaututa JAMK:n tunnuksen kautta palveluun | 
+| REQL002 | Muu tunnistautuminen varmennettava sähköpostin kautta | 
+| REQL003 | Jos arviointi tehdään ilman kirjautumista, täytyy käyttää KV:lta saatua koodia ja palauttaa KV:lle koodi valmiista arvioinnista | 
+| REQL004 | Arviointia ei voi suorittaa tunnin sisään arvioinnin aloituksesta |
 
 
 ### Tietoturva?
@@ -107,23 +121,20 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| REQTT001 | Kaikki data täytyy olla kahdella erillisellä fyysisellä serverillä | 
+| REQTT002 | Lopullinen tallennus arvioinnin jälkeen tehtävä JAMK:n verkosta | 
+| REQTT003 | Täytyy käyttää salattua yhteyttä | 
+| REQTT004 | Backuppeja X-aikavälillä | 
+
 
 ### Käytettävyys
 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQK001 | Selkeä, yksinkertainen toteutus | 
+| REQK002 | No ads! | 
+
 
 
 ## Palvelu MockUp-prototyyppi
