@@ -1,6 +1,7 @@
 Arviointi
 
 Opinnäytetyön arviointi käyttäen henkilökohtaista arviointikoodia
+
 Laatija: Siekkinen Arttu
 
 27.3.2017 / versio 0.1
