@@ -1,6 +1,7 @@
 Työkalun kielen valinta
 
 Ominaisuuden vastuuhenkilö: Arttu Siekkinen
+
 Status: Ehdotus
 
 Kuvaus
