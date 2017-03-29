@@ -154,11 +154,5 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 | [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-
-# Testauksen vaatimukset (Testing requirements)
-
-
-
-
-### Dokumentit, standardit ja lähteet
+#Testitapaukset
 
