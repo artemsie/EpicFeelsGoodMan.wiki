@@ -67,7 +67,7 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Profiilikuvaukset)
+[Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
