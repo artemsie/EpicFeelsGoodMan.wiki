@@ -1,6 +1,6 @@
 Testitapaus ID: TTID001
 Testitapauksen suunnittelija: Arttu Siekkinen
-Testitapauksen hyväksyhä: Arttu Siekkinen
+Testitapauksen hyväksyjä: Arttu Siekkinen
 Luonti päivämäärä: 27.03.2017
 
 Päivityshistoria
