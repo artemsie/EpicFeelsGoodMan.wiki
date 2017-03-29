@@ -63,7 +63,11 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 ![Touchpoint](http://i.imgur.com/l8DpsLW.png "touchpoint kuva")
 
 
+## Use case
 
+http://i.imgur.com/MGMX9PD.png
+
+![Use case](http://i.imgur.com/l8DpsLW.png "usecase kuva")
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
