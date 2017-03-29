@@ -155,7 +155,11 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 ## Testitapaukset
 
 [Testitapauskuvaus 1](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-1)
+
 [Testitapauskuvaus 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-2)
+
 [Testitapauskuvaus 3](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-3)
+
 [Testitapauskuvaus 4](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-4)
+
 [Testitapauskuvaus 5](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-5)
