@@ -69,6 +69,8 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 
 [Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus)
 
+[Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus-2)
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
