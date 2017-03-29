@@ -145,12 +145,17 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-1) | | |
-| [Ominaisuus 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-2) | | |
-| [Ominaisuus 3](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-3) | | |
-| [Ominaisuus 4](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-4) | | |
-| [Ominaisuus 5](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-5) | | |
+| [Testitapauskuvaus 1](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-1) | | |
+| [Testitapauskuvaus 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-2) | | |
+| [Testitapauskuvaus 3](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-3) | | |
+| [Testitapauskuvaus 4](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-4) | | |
+| [Testitapauskuvaus 5](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-5) | | |
 
 
-#Testitapaukset
+## Testitapaukset
 
+[Testitapauskuvaus 1](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-1)
+[Testitapauskuvaus 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-2)
+[Testitapauskuvaus 3](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-3)
+[Testitapauskuvaus 4](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-4)
+[Testitapauskuvaus 5](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Testitapaus-5)
