@@ -1,6 +1,7 @@
 Arviointi ilman tunnistautumista
 
 Ominaisuuden vastuuhenkilö: Arttu Siekkinen
+
 Status: Ehdotus
 
 
