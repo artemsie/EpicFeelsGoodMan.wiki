@@ -65,9 +65,8 @@ Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen
 
 ## Use case
 
-http://i.imgur.com/MGMX9PD.png
+![Usecase](http://i.imgur.com/MGMX9PD.png "usecase kuva")
 
-![Use case](http://i.imgur.com/l8DpsLW.png "usecase kuva")
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
