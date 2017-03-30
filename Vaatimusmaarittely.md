@@ -1,28 +1,13 @@
 # Vaatimusmäärittely
 
 
-## Sisällysluettelo
+### Johdatus
 
-* [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
-
-## Johdatus
-
+Tilaaja (Karo Saharinen) pyysi että hänelle suunniteltaisiin työkalu, jota käytettäisiin opinnäytetöiden arviointiin. Työkalun idea oli että se helpottaisi prosessia jolla töitä arvioidaan.
 
 ### Palvelukuvaus
 
-Vaatimusmäärittely käsittää opinnäytetyön arviointiin käytettävän sähköisen työkalun vaatimukset. Työkalua käytetään JAMKin opinnäytetöiden arviontiin.
+Arviointityökalun ideana on että opinnäytetyön arviointi olisi mahdollisimman automatisoitua. Opiskelija liittää tyonsä ehdotuksen arviointityökaluun ja koulutusvastaava saa tiedon ehdotuksesta, jonka jälkeen hän voi hyväksyä työn. Koulutusvastaavan hyväksynnän jälkeen työ ohjataan ohjaajille, joista opiskelijalle määrätty pääsääntöinen ohjaaja työnskentelee opiskelijan kanssa työn lähes valmiiseen tilaan. Toinen määrätty ohjaaja saa tämän jälkeen työn luettavaksi ja antaa toisen näkökulman työhön. Viimeistelty työ liitetään arviointityökaluun ja kaikki arviointiin liittyvät henkilöt saavat viimeistellyn työn arvioitavaksi.
 
 
 ### Vaatimusmäärittelytyön tilaaja
@@ -32,23 +17,20 @@ Työn tilaajana toimi Karo Saharinen Lehtori, Senior Lecturer IT, Institute of I
 
 ### Vaatimusmäärittelyn toimittaja
 
-Toimittajana toimi Arttu Siekkinen, Opiskelija, JAMK, kyberturvallisuus
+Toimittaja Arttu Siekkinen, Opiskelija, JAMK, kyberturvallisuus
 
 
 ## Asiakastarina
 
-Opiskelijan palautettua opinnäytetyö ja koulutusvastaavan hyväksyttyä tämä sivuston kautta, lähetetään kaikille arviointii osallistuville henkilökohtainen koodi, jolla pääsee arvioimaan työn.
+Opiskelija
 
-Arvioija syöttää koodin koodikenttään ja pääsee käsiksi opinnäytetyöhön, sekä arviointiin. Arvioinnin voi halutessaan jättää kesken, koska tahansa ja palata uudelleen samaan pisteeseen.
-
-Kun kaikki arvioinnit ovat valmistuneet saa koulutusvastaava tästä ilmoituksen ja valmistuneiden töiden numeroiden keskiarvot ja voi jatkaa tästä eteenpäin opiskelijan kanssa.
+Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen koulutusvastaavalleen. Koulutusvastaava vastaa opiskelijalle että hänen työnsä aihe on tarpeeksi hyvä, jotta sitä voi lähteä jalostamaan eteenpäin. Opiskelijalle määrätään tämän jälkeen kaksi (2) ohjaajaa joiden kanssa hän työskentelee opinnäytetyön parissa. Ensimmäinen ohjaajista on niin sanottu pääsääntöinen ohjaaja, jonka kanssa opiskelija on huomattavasti enemmän tekemisissä. Toinen ohjaajista on toissijainen ohjaaja, jota oppilas tapaa vain muutaman kerran, mutta hän osallistuu ensisijaisen ohjaajan kanssa työn arviointiin. Opiskelija ryhtyy työstämään opinnäytetyötään pääsääntöisen ohjaajan kanssa. Opiskelija raataa niska limassa yöt ja päivät työnsä parissa ja kun hän viimein saa työnsä lähes valmiiseen tilaan, hän antaa sen toissijaisen ohjaajan luettavaksi. Ohjaaja hyväksyy työn ja se on valmis liitettäväksi arviointityökaluun. Opiskelija odottaa että koulutusvastaava ja vertaisarvioijat ovat saaneet työn luettua ja arvioitua jonka jälkeen hän saa arvosanan työstään.
 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
+## Profiilikuvaukset
 [Profiilikuvaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Profiilikuvaukset)
 
-## Sidosryhmäkuva (Stakeholder map)
+## Sidosryhmät
 
 ![Sidosryhmät](https://i.imgur.com/60CTQWj.png "sidosryhmät kuva")
 
