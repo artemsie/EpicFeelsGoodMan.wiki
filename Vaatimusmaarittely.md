@@ -84,20 +84,20 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 | ETVAAT003 | Opiskelijan, ohjaajien ja koulutusvastaavan välillä kulkevat ilmoitukset on oltava välittömiä  | Viestintä | Arttu Siekkinen |
 | ETVAAT004 | Arviointityökalulla on pääsy koulun tietokantaan | Tiedon hallinta | Arttu Siekkinen |
 
-### Suorituskyky? (Performance)
+### Suorituskyky
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | ETVAAT001S | Arviointityökalun tulee toimia myös vanhemmilla tietokoneilla | Suorituskyky | Arttu Siekkinen |
 
-### Luotettavuus?
+### Luotettavuus
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | ETVAAT001L | Arviointityökalun kaikista opinnäytetöistä ja niiden versioista oltava varmuuskopiot  | Luotettavuus | Arttu Siekkinen |
 
 
-###Tietoturva?
+### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
