@@ -1,4 +1,4 @@
-Testitapaus ID: TTID001
+###Testitapaus ID: TTID001
 
 Testitapauksen suunnittelija: Arttu Siekkinen
 
@@ -6,22 +6,22 @@ Testitapauksen hyväksyjä: Arttu Siekkinen
 
 Luonti päivämäärä: 27.03.2017
 
-Päivityshistoria
+### Päivityshistoria
 
 Versio 0.1 - 28.03.2017 - Arttu Siekkinen - Testitapaus luotu
 
-Testitapauksen kuvaus
+### Testitapauksen kuvaus
 
 Opinnäytetyön arvionti jätetään kesken ja sitä yritetään jatkaa myöhemmin.
 
-Lähde testille
+### Lähde testille
 
 
-Alkutilanne
+### Alkutilanne
 
 Arviontityökalu on toiminnassa ja arvioitava opinnäytetyö on palautettuna järjestelmään. Käyttäjällä tulee olla tarvittavat oikeudet opinnäytetyön arviointiin.
 
-Testiaskeleet
+### Testiaskeleet
 
 1. Työkalun avaaminen
 2. Arviointiin siirtyminen
@@ -31,8 +31,10 @@ Testiaskeleet
 6. Suljetaan työkalu väärin alt+f4
 7. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
 
-Lopputilanne
+### Huomioitavaa testin aikana
+
+### Lopputilanne
 
 Palattaessa työkalun käyttöön sulkemisen jälkeen arvionti jatkuu kohdasta johon ennen sulkemista jäätiin.
 
-Testin tulos: Pass
+### Testin tulos: Pass
