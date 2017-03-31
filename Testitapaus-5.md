@@ -18,7 +18,7 @@ Käyttäjä on hukannut/unohtanut salasanansa ja ei pääse kirjautumaan työkal
 
 ### Lähde testille
 
-REQ102
+* ETVAAT003K
 
 ### Alkuilanne
 
