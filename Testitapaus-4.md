@@ -1,38 +1,44 @@
-Testitapaus ID: TTID004
+## Uloskirjautuminen
 
-Testitapauksen suunnittelija: Arttu Siekkinen
+### Testitapaus ID: TTID004
 
-Testitapauksen hyväksyjä: Arttu Siekkinen
+* Testitapauksen suunnittelija: Arttu Siekkinen
 
-Luonti päivämäärä: 27.03.2017
+* Testitapauksen hyväksyjä: Arttu Siekkinen
 
-Päivityshistoria
+* Luonti päivämäärä: 27.03.2017
 
-Versio 0.1 - 28.03.2017 - Arttu Siekkinen - Testitapaus luotu
+### Päivityshistoria
 
-Testitapauksen kuvaus
+* Versio 0.1 - 27.03.2017 - Arttu Siekkinen - Testitapaus luotu
 
-Opinnäytetyön arvionti jätetään kesken ja sitä yritetään jatkaa myöhemmin.
+### Testitapauksen kuvaus
 
-Lähde testille
+Arviointityökalusta uloskirjautuminen
 
+### Testin tavoite
 
-Alkutilanne
+Testataan että kun työkalusta kirjaudutaan ulos sinne ei pääse takaisin ilman uudelleenkirjautumista
 
-Arviontityökalu on toiminnassa ja arvioitava opinnäytetyö on palautettuna järjestelmään. Käyttäjällä tulee olla tarvittavat oikeudet opinnäytetyön arviointiin.
+### Alkutilanne
 
-Testiaskeleet
+Käyttäjä on työkalun sisällä ja valmiina kirjautumaan ulos
 
-1. Työkalun avaaminen
-2. Arviointiin siirtyminen
-3. ALoitetaan arviointi
-4. Suljetaan työkalu oikein
-5. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
-6. Suljetaan työkalu väärin alt+f4
-7. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
+### Testiaskeleet
 
-Lopputilanne
+1. Kirjaudutaan ulos työkalusta
+2. Painetaan selaimen edellinen-painiketta
+3. Toistetaan kohta 2 useaan kertaan
+4. Selain on kotisivullaan
 
-Palattaessa työkalun käyttöön sulkemisen jälkeen arvionti jatkuu kohdasta johon ennen sulkemista jäätiin.
+### Huomioitavaa testin aikana
+
+* Huomioitavaa on että uloskirjautuminen tehdään huolella loppuun asti
+
+### Lopputilanne
+
+Selain on työkalun sisäänkirjautumissivulla
 
 Testin tulos: Pass
+
+* Käyttäjien tileihin ei päästy käsiksi painamalla selaimen edellinen-painiketta
