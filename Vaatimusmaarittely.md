@@ -96,6 +96,7 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 |:-:|:-:|:-:|:-:|
 | ETVAAT001L | Arviointityökalun kaikista opinnäytetöistä ja niiden versioista oltava varmuuskopiot  | Luotettavuus | Arttu Siekkinen |
 
+
 ###Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
