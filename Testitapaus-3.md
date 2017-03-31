@@ -1,28 +1,26 @@
-Testitapaus ID: TTID003
+## Kielten toimivuus
 
-Testitapauksen suunnittelija: Arttu Siekkinen
+### Testitapaus ID: TTID003
 
-Testitapauksen hyväksyjä: Arttu Siekkinen
+* Testitapauksen suunnittelija: Arttu Siekkinen
 
-Luonti päivämäärä: 27.03.2017
+* Testitapauksen hyväksyjä: Arttu Siekkinen
 
-Päivityshistoria
+* Luonti päivämäärä: 27.03.2017
 
-Versio 0.1 - 28.03.2017 - Arttu Siekkinen - Testitapaus luotu
+### Päivityshistoria
 
-Testitapauksen kuvaus
+* Versio 0.1 - 27.03.2017 - Arttu Siekkinen - Testitapaus luotu
+
+### Testitapauksen kuvaus
 
 Testataan että työkalun käyttöliittymässä toimivat kolme yleisintä kieltä, Suomi, Englanti ja Ruotsi.
 
-Lähde testille
-
-
-
-Alkutilanne
+### Alkutilanne
 
 Työkalun käyttöliittymän pohja on rakennettu ja teksti on syötetty palveluun.
 
-Testiaskeleet
+### Testiaskeleet
 
 1. Työkalun avaaminen
 2. Kielivalikon avaaminen
@@ -30,8 +28,10 @@ Testiaskeleet
 4. Manuaalisesti käydään työkalu läpi sivu sivulta ja tarkistetaan oikeinkirjoitus
 5. Valitaan seuraava kieli ja toistetaan kohta 4.
 
-Testin lopputilanne
+### Testin lopputilanne
 
-Kielet on käyty läpi ja kaikki kielet oli oikein kirjoitettu sekä kielioppi oli kunnossa.
+Kielet on käyty läpi ja ne on tarkistettu manuaalisesti perinpohjaisesti.
 
-Testin tulos: Pass
+### Testin tulos: Pass
+
+* Kielet näkyvät oikein työkalussa ja kirjoitus- tai kielioppivirheitä ei ollut
