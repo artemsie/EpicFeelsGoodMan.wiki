@@ -112,6 +112,7 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 |:-:|:-:|:-:|:-:|
 | ETVAAT001K | Arviointityökalulla on oltava selkeä ja yksinkertainen toteutus | Käytettävyys | Arttu Siekkinen |
 | ETVAAT002K | No ads! | Käytettävyys | Arttu Siekkinen |
+| ETVAAT003K | Käyttäjä pystyy tarvittaessa pyytämään työkalulta uuden salasanan | Käytettävyys | Arttu Siekkinen |
 
 
 ## Palvelu MockUp-prototyyppi
