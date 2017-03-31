@@ -62,64 +62,58 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| TVAAT001 | Käyttäjä pystyy liittämään arviointityökaluun opinnäytetyön | Tiedon hallinta |
-| TVAAT002 | Käyttäjällä on pääsy opinnäytetyön aikaisempiin versioihin | Käytettävyys |
-| TVAAT003 | Arviointityökalu ilmoittaa keskeneräisistä toiminnoista | Muistutukset |
-| TVAAT004 | Työkalu kysyy ohjaajien tiedot käyttäjältä | Tiedon hallinta |
-| TVAAT005 | Työkalu kysyy vertaisarvioijien tiedot käyttäjältä | Tiedon hallinta |
-| TVAAT006 | Mahdollisen käyttäjätunnuksen salasana täytyy pystyä palauttamaan sähköpostitse | Käytettävyys |
-| TVAAT007 | Ohjaajien tietoja voi muokata | Tiedon hallinta |
-| TVAAT008 | Vertaisarvioijien tietoja voi muokata | Tiedon hallinta |
-| TVAAT009 | Arviointi pitää pystyä suorittamaan kirjautumatta palveluun | Käytettävyys |
-| TVAAT010 | Käyttäjä pystyy lukemaan opinnäytetyön lataamatta sitä päätteelle | Käytettävyys |
+| TVAAT001 | Käyttäjä pystyy liittämään arviointityökaluun opinnäytetyön | Tiedon hallinta | Arttu Siekkinen |
+| TVAAT002 | Käyttäjällä on pääsy opinnäytetyön aikaisempiin versioihin | Käytettävyys | Arttu Siekkinen |
+| TVAAT003 | Arviointityökalu ilmoittaa keskeneräisistä toiminnoista | Muistutukset | Arttu Siekkinen |
+| TVAAT004 | Työkalu kysyy ohjaajien tiedot käyttäjältä | Tiedon hallinta | Arttu Siekkinen |
+| TVAAT005 | Työkalu kysyy vertaisarvioijien tiedot käyttäjältä | Tiedon hallinta | Arttu Siekkinen |
+| TVAAT006 | Mahdollisen käyttäjätunnuksen salasana täytyy pystyä palauttamaan sähköpostitse | Käytettävyys | Arttu Siekkinen |
+| TVAAT007 | Ohjaajien tietoja voi muokata | Tiedon hallinta | Arttu Siekkinen |
+| TVAAT008 | Vertaisarvioijien tietoja voi muokata | Tiedon hallinta | Arttu Siekkinen |
+| TVAAT009 | Arviointi pitää pystyä suorittamaan kirjautumatta palveluun | Käytettävyys | Arttu Siekkinen |
+| TVAAT010 | Käyttäjä pystyy lukemaan opinnäytetyön lataamatta sitä päätteelle | Käytettävyys | Arttu Siekkinen |
 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| ETVAAT001 | Arviointityökalun pitää toimia kaikilla selaimilla | Käytettävyys | Arttu Siekkinen |
+| ETVAAT002 | Arviointityökalun pitää voida käyttää ulkoisesti (ei JAMKin verkossa) | Käytettävyys | Arttu Siekkinen |
+| ETVAAT003 | Opiskelijan, ohjaajien ja koulutusvastaavan välillä kulkevat ilmoitukset on oltava välittömiä  | Viestintä | Arttu Siekkinen |
+| ETVAAT004 | Arviointityökalulla on pääsy koulun tietokantaan | Tiedon hallinta | Arttu Siekkinen |
 
 ### Suorituskyky? (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQS001 | Täytyy toimia alle 200ms pingillä | 
-| REQS002 | Täytyy toimi myös vanhemmilla tietokoneilla |
+| ETVAAT001S | Arviointityökalun tulee toimia myös vanhemmilla tietokoneilla | Suorituskyky | Arttu Siekkinen |
 
 ### Luotettavuus?
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| ETVAAT001L | Arviointityökalun kaikista opinnäytetöistä ja niiden versioista oltava varmuuskopiot  | Luotettavuus | Arttu Siekkinen |
 
+###Tietoturva?
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQL001 | Opiskelijan ja KV:n täytyy tunnistaututa JAMK:n tunnuksen kautta palveluun | 
-| REQL002 | Muu tunnistautuminen varmennettava sähköpostin kautta | 
-| REQL003 | Jos arviointi tehdään ilman kirjautumista, täytyy käyttää KV:lta saatua koodia ja palauttaa KV:lle koodi valmiista arvioinnista | 
-| REQL004 | Arviointia ei voi suorittaa tunnin sisään arvioinnin aloituksesta |
-
-
-### Tietoturva?
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQTT001 | Kaikki data täytyy olla kahdella erillisellä fyysisellä serverillä | 
-| REQTT002 | Lopullinen tallennus arvioinnin jälkeen tehtävä JAMK:n verkosta | 
-| REQTT003 | Täytyy käyttää salattua yhteyttä | 
-| REQTT004 | Backuppeja X-aikavälillä | 
-
+| ETVAAT001T | Käyttäjien tulee tunnistaututa palveluun JAMKin tunnuksia käyttäen | Tietoturva | Arttu Siekkinen |
+| ETVAAT002T | Muu tunnistautuminen varmennettava sähköpostin kautta | Tietoturva | Arttu Siekkinen |
+| ETVAAT003T | Jos arviointi tehdään ilman kirjautumista täytyy käyttää koulutusvastaavalta saatua koodia ja palauttaa koulutusvastaavalle koodi valmiista arvioinnista | Tietoturva | Arttu Siekkinen |
+| ETVAAT004T | Aina! käytettävä salattua yhteyttä | Tietoturva | Arttu Siekkinen |
 
 ### Käytettävyys
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQK001 | Selkeä, yksinkertainen toteutus | 
-| REQK002 | No ads! | 
-
+| REQK001 | Arviointityökalulla on oltava selkeä ja yksinkertainen toteutus | Käytettävyys | Arttu Siekkinen |
+| REQK002 | No ads! | Käytettävyys | Arttu Siekkinen |
 
 
 ## Palvelu MockUp-prototyyppi
-
 
 
 ![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
