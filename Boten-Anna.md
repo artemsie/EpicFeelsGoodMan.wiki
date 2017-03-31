@@ -1,6 +1,4 @@
-# Profiili 1
-
-### Boten Anna
+## Boten Anna
 
 Boten Anna on 35-vuotias ohjelmistoinsinööri Protaconilla.
 
