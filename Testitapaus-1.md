@@ -12,29 +12,33 @@
 
 ### Testitapauksen kuvaus
 
-Opinnäytetyön arvionti jätetään kesken ja sitä yritetään jatkaa myöhemmin.
-
-### Lähde testille
-
+Opinnäytetyön arvionti arviointityökalussa jätetään kesken ja sitä yritetään jatkaa myöhemmin.
 
 ### Alkutilanne
 
-Arviontityökalu on toiminnassa ja arvioitava opinnäytetyö on palautettuna järjestelmään. Käyttäjällä tulee olla tarvittavat oikeudet opinnäytetyön arviointiin.
+Arviontityökalu on toiminnassa ja arvioitava opinnäytetyö on palautettuna järjestelmään. Käyttäjällä on tarvittavat oikeudet opinnäytetyön arviointiin.
 
 ### Testiaskeleet
 
-1. Työkalun avaaminen
-2. Arviointiin siirtyminen
-3. ALoitetaan arviointi
+1. Arviointiyökalun avaaminen
+2. Arviointiin siirtyminen työkalussa
+3. Aloitetaan arviointi
 4. Suljetaan työkalu oikein
 5. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
 6. Suljetaan työkalu väärin alt+f4
 7. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
+8. Sammutetaan pääte virtakytkimestä
+9. Palataan työkalun käyttöön ja tarkistetaan että arvionti jatkuu kohdasta johon jäätiin
 
 ### Huomioitavaa testin aikana
+
+* Huomoitavaa on että testi jatkuu juuri siitä kohdasta johon edellisellä kerralla jäätiin.
+* Huomioitavaa on että testi on sama jonka arviointi aikaisemmin jätettiin kesken
 
 ### Lopputilanne
 
 Palattaessa työkalun käyttöön sulkemisen jälkeen arvionti jatkuu kohdasta johon ennen sulkemista jäätiin.
 
-### Testin tulos: Pass
+### Testin tulos: #### Pass
+
+* Arviointityökalu jatkaa arviointia siitä kohdasta johon edellisellä kerralla jäätiin
