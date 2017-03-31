@@ -110,8 +110,8 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQK001 | Arviointityökalulla on oltava selkeä ja yksinkertainen toteutus | Käytettävyys | Arttu Siekkinen |
-| REQK002 | No ads! | Käytettävyys | Arttu Siekkinen |
+| ETVAAT001K | Arviointityökalulla on oltava selkeä ja yksinkertainen toteutus | Käytettävyys | Arttu Siekkinen |
+| ETVAAT002K | No ads! | Käytettävyys | Arttu Siekkinen |
 
 
 ## Palvelu MockUp-prototyyppi
