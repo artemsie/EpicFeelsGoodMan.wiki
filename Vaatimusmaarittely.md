@@ -52,9 +52,9 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-[Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus)
+[Palveluun kirjautuminen ja tunnistatuminen](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus)
 
-[Käyttotapaukset](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus-2)
+[Opinnäytetyön arviointi](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Kayttotapauskuvaus-2)
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
