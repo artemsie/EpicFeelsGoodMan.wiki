@@ -60,18 +60,19 @@ Opiskelijalla on idea opinnäytetyön aiheeksi ja hän lähettää ehdotuksen ko
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 
-
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Työtä ei voi palauttaa tunnistautumatta | 
-| REQ002 | Koulutusvastaavan tulee olla tunnistautunut | 
-| REQ003 | Kielen vaihtaminen mahdollista | 
-| REQ004 | Arviointi pitää pystyä tekemään pelkän puheen ja kuulon avulla | 
-| REQ006 | Arvioijan täytyy saada ilmoitus, kun arviointi on valmis | 
-| REQ007 | Mahdollisen käyttäjätunnuksen salasana täytyy pystyä palauttamaan sähköpostitse |
-| REQ008 | Arvioijan ei ole välttämätöntä kirjautua sisään arvioidakseen työn |
-| REQ009 | Puhetunniste ja ääneen luku |
-| REQ009 | Arviointi pitää pystyä suorittamaan kirjautumatta palveluun |
+| TVAAT001 | Käyttäjä pystyy liittämään arviointityökaluun opinnäytetyön | Tiedon hallinta |
+| TVAAT002 | Käyttäjällä on pääsy opinnäytetyön aikaisempiin versioihin | Käytettävyys |
+| TVAAT003 | Arviointityökalu ilmoittaa keskeneräisistä toiminnoista | Muistutukset |
+| TVAAT004 | Työkalu kysyy ohjaajien tiedot käyttäjältä | Tiedon hallinta |
+| TVAAT005 | Työkalu kysyy vertaisarvioijien tiedot käyttäjältä | Tiedon hallinta |
+| TVAAT006 | Mahdollisen käyttäjätunnuksen salasana täytyy pystyä palauttamaan sähköpostitse | Käytettävyys |
+| TVAAT007 | Ohjaajien tietoja voi muokata | Tiedon hallinta |
+| TVAAT008 | Vertaisarvioijien tietoja voi muokata | Tiedon hallinta |
+| TVAAT009 | Arviointi pitää pystyä suorittamaan kirjautumatta palveluun | Käytettävyys |
+| TVAAT010 | Käyttäjä pystyy lukemaan opinnäytetyön lataamatta sitä päätteelle | Käytettävyys |
+
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
