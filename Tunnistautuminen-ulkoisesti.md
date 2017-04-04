@@ -15,7 +15,8 @@ Sivustolle ei ole pakollista tunnistautua JAMKin kautta vaan käyttämällä yks
 
 ### Käyttäjätarina
 
-Matti Matinpoika oli pitkään Jesse Jämerän luokkakaveri JAMKissa, mutta valmistui ennen Jesseä ja hänellä ei enää ole JAMKin tunnuksia. Matti oli mukana kun Jesse suunnitteli ja teki opinnäytetyötään, joten hän olisi loistava henkilö arvioimaan hänen työnsä. Näin hän pystyy arvioimaan työn ilman JAMKin kautta tunnistautumista.
+[Harri Hakkarainen](https://github.com/artemsie/EpicFeelsGoodMan/wiki/1.2.4-Harri-Hakkarainen) On vertaisarvioijana kaverinsa opiinäytetyössä ja ei nykyään enää omista JAMKin tunnuksia, joten hänen pitää pystyä kirjautumaan palveluun muuta kautta.
+
 
 ### Käyttönäkymä
 
