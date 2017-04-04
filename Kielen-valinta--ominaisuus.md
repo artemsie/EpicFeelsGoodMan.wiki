@@ -10,11 +10,11 @@ Arviontityökalussa on mahdollista valita useista eri kielistä joilla sitä on 
 
 ### Käyttötapaus
 
-[Työkaluun kirjautuminen ja tunnistautuminen](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Use-Case-2:-Kirjautuminen-ty%C3%B6kaluun-ja-tunnistautuminen)
+[Use Case 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Use-Case-2:-Kirjautuminen-ty%C3%B6kaluun-ja-tunnistautuminen)
 
 ### Käyttäjätarina
 
-Opiskelija Carlos Martinez on kotoisin Venezuelasta ja vaikka hän puhuu hyvin englantia, on hänen äidinkielensä espanja. Senor Martinezista tuntuu luonnollisemmalta ja turvallisemmalta arvioida luokkakaverinsa työ omalla äidinkielellään jotta mahdollisilta väärinkäsityksiltä vältytään.
+Opiskelija [Mauno Häkkinen](https://github.com/artemsie/EpicFeelsGoodMan/wiki/1.2.5-Mauno-H%C3%A4kkinen) on kotoisin Ruotsista ja vaikka hän puhuu hyvin englantia, on hänen äidinkielensä Ruotsi. Maunosta tuntuu luonnollisemmalta ja turvallisemmalta arvioida luokkakaverinsa työ omalla äidinkielellään, jotta mahdollisilta väärinkäsityksiltä vältytään.
 
 ### Mockup
 
