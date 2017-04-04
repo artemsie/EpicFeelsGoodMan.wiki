@@ -1,14 +1,14 @@
-Kirjautuminen palveluun ja tunnistautuminen.
+## Kirjautuminen palveluun ja tunnistautuminen.
 
 Kirjautuminen palveluun on mahdollista JAMKin kautta tunnistautumalla tai ulkopuolisena käyttäjänä. Palveluun tunnistautuminen on pakollista henkilölle, joka aikoo työn palauttaa ja koulutusvastaavalle, joka tarkastaa työn. Molempien on tunnistaduttava palveluun JAMKin kautta.
 
 
-Laatija: Siekkinen Arttu
+### Laatija: Siekkinen Arttu
 
-27.3.2017 / versio 0.1
-Palveluun tunnistautuminen
+* 27.3.2017 / versio 0.1
+* Palveluun tunnistautuminen
 
-Tunnistautumistarkoitukset
+### Tunnistautumistarkoitukset
 
 Opiskelijan joka palauttaa työn ja sen tarkastavan koulutusvastaavan on tunnistauduttava JAMKin tunnuksilla. JAMKin kautta tunnistautuminen on pakollista, jotta voidaan indentifioida että käyttäjät ovat oikeat henkilöt. Onnistuneen tunnistautumisen jälkeen voidaan siirtyä arviointiin.
 
