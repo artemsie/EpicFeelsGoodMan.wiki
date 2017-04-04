@@ -10,7 +10,7 @@ Arviontityökalussa on mahdollista valita useista eri kielistä joilla sitä on 
 
 ### Käyttötapaus
 
-Opiskelija joka arvioi esimerkiksi luokkatoverinsa työn ei välttämättä ymmärrä suomen kieltä niin hänelle ja kaikille muille pitää tarjota mahdollisimman paljon kieliä joista valita.
+[Työkaluun kirjautuminen ja tunnistautuminen](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Use-Case-2:-Kirjautuminen-ty%C3%B6kaluun-ja-tunnistautuminen)
 
 ### Käyttäjätarina
 
