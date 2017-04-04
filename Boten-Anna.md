@@ -1,1 +1,0 @@
-[Profiili2] (https://github.com/artemsie/EpicFeelsGoodMan/wiki/1.2.5-Mauno-H%C3%A4kkinen)
