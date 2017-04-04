@@ -1,26 +1,26 @@
-Työkalun kielen valinta
+## Työkalun kielen valinta
 
-Ominaisuuden vastuuhenkilö: Arttu Siekkinen
+* Ominaisuuden vastuuhenkilö: Arttu Siekkinen
 
-Status: Ehdotus
+* Status: Ehdotus
 
-Kuvaus
+### Kuvaus
 
 Arviontityökalussa on mahdollista valita useista eri kielistä joilla sitä on mahdollista käyttää.
 
-Käyttötapaus
+### Käyttötapaus
 
 Opiskelija joka arvioi esimerkiksi luokkatoverinsa työn ei välttämättä ymmärrä suomen kieltä niin hänelle ja kaikille muille pitää tarjota mahdollisimman paljon kieliä joista valita.
 
-Käyttäjätarina
+### Käyttäjätarina
 
 Opiskelija Carlos Martinez on kotoisin Venezuelasta ja vaikka hän puhuu hyvin englantia, on hänen äidinkielensä espanja. Senor Martinezista tuntuu luonnollisemmalta ja turvallisemmalta arvioida luokkakaverinsa työ omalla äidinkielellään jotta mahdollisilta väärinkäsityksiltä vältytään.
 
-Mockup
+### Mockup
 
 kuva
 
-Ominaisuuteen liittyvät vaatimukset
+### Ominaisuuteen liittyvät vaatimukset
 
 Käyttäjä näkee selkeästi mikä kieli on valittuna. Kukin kieli on kirjoitettu sen omalla kielellä ja sillä kirjoitusasulla jota käytetään kyseisessä maassa. Kaikki käytetyt kielet täytyy olla virallisen kääntäjän kääntämiä.
 
