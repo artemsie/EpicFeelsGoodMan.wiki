@@ -11,7 +11,7 @@ Sivustolle ei ole pakollista tunnistautua JAMKin kautta vaan käyttämällä yks
 
 ### Käyttötapauskuvaus
 
-Käyttäjä ei jostain syystä omista JAMKin tunnuksia tai ei niitä halua luoda joten näin hänen on mahdollista arvioida esimerkiksi kaverinsa opinnäytetyö tunnistautumatta.
+[Use Case 2](https://github.com/artemsie/EpicFeelsGoodMan/wiki/Use-Case-2:-Kirjautuminen-ty%C3%B6kaluun-ja-tunnistautuminen)
 
 ### Käyttäjätarina
 
